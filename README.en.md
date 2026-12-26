@@ -1,0 +1,62 @@
+# MB PDFs
+
+![MB PDFs /mb](logo.png)
+
+<p align="center"><a href="README.md">Português</a> · <b>English</b> · <a href="README.es.md">Español</a></p>
+
+<p align="center">
+  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Download APK for Android" src="https://img.shields.io/badge/Download_APK_for_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
+</p>
+
+PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
+
+**Version 0.3, still being tested.**
+
+## What it does
+
+| | |
+|---|---|
+| **Read** | find, copy text, highlight, presentation mode |
+| **Sign** | by drawing, typing your name or using a photo of your signature |
+| **Annotate** | drawing, text, stamp, check mark, X and note |
+| **Forms** | fill in fields and tick boxes |
+| **Pages** | reorder, rotate, delete, merge and extract; page numbers and watermark |
+| **Scan** | a photo of a sheet becomes a PDF, with corner adjustment |
+| **Export and shrink** | text to Word; a lighter copy to send |
+| **Print** | on computer and phone |
+
+## On the computer
+
+<p align="center"><img src="img/en-1-ler.png" alt="Signed contract open on the computer" width="820"></p>
+
+<p align="center"><img src="img/en-2-ferramentas.png" alt="Tools window" width="820"></p>
+
+<p align="center"><img src="img/en-3-organizar.png" alt="Organize pages" width="820"></p>
+
+## On the phone
+
+<p align="center">
+  <img src="img/en-4-celular.png" alt="Reading on the phone" width="240">
+  <img src="img/en-5-editar.png" alt="Edit menu on the phone" width="240">
+  <img src="img/en-6-anotar.png" alt="Annotation tools on the phone" width="240">
+</p>
+
+## Install
+
+- **Windows 10 / 11:** open the downloaded file. The installer has no paid signature, so Windows may warn that it does not know the program.
+- **Android 8+ (64 bits):** open the `.apk` and allow the installation when Android asks.
+
+When a new version is out, the app tells you. It only goes online for that.
+
+## Good to know
+
+- The original file is never changed without your confirmation: the app saves a copy.
+- Export to Word carries the text only, without images or page layout.
+- Reduce size turns pages into images, so text can no longer be selected. It always saves a new file.
+- What you type in a form is drawn on top of the field. It prints and sends correctly, but a system that reads the fields internally will see them empty.
+- Password-protected PDFs open with the password, but their pages cannot be reorganized.
+
+---
+
+© 2026 MB PDFs. All rights reserved. Third-party license notices are inside the app, under **About**. Only the installers live here.
