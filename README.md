@@ -15,7 +15,7 @@ Leitor e editor de PDF para Windows e Android. Sem conta, sem anúncio, e funcio
 
 ## O que faz
 
-| | |
+| Função | O que dá para fazer |
 |---|---|
 | **Ler** | buscar, copiar texto, marca-texto, apresentação |
 | **Assinar** | desenhando, digitando o nome ou com uma foto da assinatura |

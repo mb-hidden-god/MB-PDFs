@@ -15,7 +15,7 @@ PDF reader and editor for Windows and Android. No account, no ads, works offline
 
 ## What it does
 
-| | |
+| Feature | What you can do |
 |---|---|
 | **Read** | find, copy text, highlight, presentation mode |
 | **Sign** | by drawing, typing your name or using a photo of your signature |
