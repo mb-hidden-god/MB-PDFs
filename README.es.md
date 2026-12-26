@@ -11,7 +11,7 @@
 
 Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funciona sin internet. Tus documentos no salen del aparato. El idioma (portugués, inglés o español) se cambia dentro de la aplicación.
 
-**Versión 0.3, todavía en pruebas.**
+**Versión 0.4, todavía en pruebas.**
 
 ## Qué hace
 
@@ -25,6 +25,8 @@ Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funcio
 | **Escanear** | la foto de una hoja se convierte en PDF, ajustando las esquinas |
 | **Exportar y reducir** | texto a Word; copia más liviana para enviar |
 | **Imprimir** | en la computadora y en el teléfono |
+| **Markdown y HTML** | abrir archivos `.md` y `.html` y guardarlos como PDF |
+| **Compartir** | en el celular, enviar el archivo a otra aplicación |
 
 ## En la computadora
 

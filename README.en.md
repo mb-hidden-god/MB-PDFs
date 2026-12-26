@@ -11,7 +11,7 @@
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
 
-**Version 0.3, still being tested.**
+**Version 0.4, still being tested.**
 
 ## What it does
 
@@ -25,6 +25,8 @@ PDF reader and editor for Windows and Android. No account, no ads, works offline
 | **Scan** | a photo of a sheet becomes a PDF, with corner adjustment |
 | **Export and shrink** | text to Word; a lighter copy to send |
 | **Print** | on computer and phone |
+| **Markdown and HTML** | open `.md` and `.html` files and save them as PDF |
+| **Share** | on the phone, send the file to another app |
 
 ## On the computer
 
