@@ -5,8 +5,8 @@
 <p align="center"><a href="README.md">Português</a> · <a href="README.en.md">English</a> · <b>Español</b></p>
 
 <p align="center">
-  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar_para_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
-  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Descargar APK para Android" src="https://img.shields.io/badge/Descargar_APK_para_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar_para_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Descargar APK para Android" src="https://img.shields.io/badge/Descargar_APK_para_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
 </p>
 
 Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funciona sin internet. Tus documentos no salen del aparato. El idioma (portugués, inglés o español) se cambia dentro de la aplicación.

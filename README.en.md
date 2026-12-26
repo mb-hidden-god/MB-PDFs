@@ -5,8 +5,8 @@
 <p align="center"><a href="README.md">Português</a> · <b>English</b> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
-  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
-  <a href="https://github.com/marcosjunior086-coder/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Download APK for Android" src="https://img.shields.io/badge/Download_APK_for_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Download APK for Android" src="https://img.shields.io/badge/Download_APK_for_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
 </p>
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
