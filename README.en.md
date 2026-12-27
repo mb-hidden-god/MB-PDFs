@@ -11,19 +11,20 @@
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
 
-**Version 0.4, still being tested.**
+**Version 0.5, still being tested.**
 
 ## What it does
 
 | Feature | What you can do |
 |---|---|
-| **Read** | find, copy text, highlight, presentation mode |
+| **Read** | find, copy text, highlight, presentation mode, night mode; reopens on the page where you stopped |
+| **Home and favorites** | go back to the start screen without closing the app and mark favorite files |
 | **Sign** | by drawing, typing your name or using a photo of your signature |
 | **Annotate** | drawing, text, stamp, check mark, X and note |
 | **Forms** | fill in fields and tick boxes |
-| **Pages** | reorder, rotate, delete, merge and extract; page numbers and watermark |
+| **Pages** | reorder, rotate, delete, merge and extract; page numbers, watermark, header and footer |
 | **Scan** | a photo of a sheet becomes a PDF, with corner adjustment |
-| **Export and shrink** | text to Word; a lighter copy to send |
+| **Export and shrink** | text to Word; a page as an image; a lighter copy to send |
 | **Print** | on computer and phone |
 | **Markdown and HTML** | open `.md` and `.html` files and save them as PDF |
 | **Share** | on the phone, send the file to another app |

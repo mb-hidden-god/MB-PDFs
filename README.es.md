@@ -11,19 +11,20 @@
 
 Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funciona sin internet. Tus documentos no salen del aparato. El idioma (portugués, inglés o español) se cambia dentro de la aplicación.
 
-**Versión 0.4, todavía en pruebas.**
+**Versión 0.5, todavía en pruebas.**
 
 ## Qué hace
 
 | Función | Qué se puede hacer |
 |---|---|
-| **Leer** | buscar, copiar texto, resaltar, modo presentación |
+| **Leer** | buscar, copiar texto, resaltar, modo presentación, modo nocturno; vuelve a abrir en la página donde lo dejaste |
+| **Inicio y favoritos** | volver a la pantalla inicial sin cerrar el programa y marcar archivos favoritos |
 | **Firmar** | dibujando, escribiendo el nombre o con una foto de la firma |
 | **Anotar** | dibujo, texto, sello, visto, X y nota |
 | **Formularios** | escribir en los campos y marcar casillas |
-| **Páginas** | reordenar, girar, borrar, unir y extraer; numerar y marca de agua |
+| **Páginas** | reordenar, girar, borrar, unir y extraer; numerar, marca de agua, encabezado y pie de página |
 | **Escanear** | la foto de una hoja se convierte en PDF, ajustando las esquinas |
-| **Exportar y reducir** | texto a Word; copia más liviana para enviar |
+| **Exportar y reducir** | texto a Word; una página como imagen; copia más liviana para enviar |
 | **Imprimir** | en la computadora y en el teléfono |
 | **Markdown y HTML** | abrir archivos `.md` y `.html` y guardarlos como PDF |
 | **Compartir** | en el celular, enviar el archivo a otra aplicación |
