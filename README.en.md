@@ -11,7 +11,7 @@
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
 
-**Version 0.6, still being tested.**
+**Version 0.7, still being tested.**
 
 ## What it does
 
@@ -22,7 +22,7 @@ PDF reader and editor for Windows and Android. No account, no ads, works offline
 | **Sign** | by drawing, typing your name or using a photo of your signature |
 | **Annotate** | drawing, text, stamp, check mark, X and note |
 | **Forms** | fill in fields and tick boxes |
-| **Pages** | reorder, rotate, delete, merge and extract; page numbers, watermark, header and footer; split into several files |
+| **Pages** | reorder, rotate, delete, merge and extract; page numbers, watermark, header and footer; split into several files; save a password-protected copy |
 | **Scan** | a photo of a sheet becomes a PDF, with corner adjustment |
 | **Export and shrink** | text to Word; a page as an image; a lighter copy to send |
 | **Print** | on computer and phone |
@@ -55,6 +55,7 @@ When a new version is out, the app tells you. It only goes online for that.
 ## Good to know
 
 - Read aloud uses the voice installed on your device and does not send the text to the internet. A PDF that is only images has no text to read.
+- Setting a password saves a new copy with 256-bit AES. If you forget the password, it cannot be recovered.
 - When you split a PDF, the computer saves the files to a folder and the phone saves a `.zip`.
 - The original file is never changed without your confirmation: the app saves a copy.
 - Export to Word carries the text only, without images or page layout.

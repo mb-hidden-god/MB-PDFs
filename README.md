@@ -11,7 +11,7 @@
 
 Leitor e editor de PDF para Windows e Android. Sem conta, sem anúncio, e funciona sem internet. Os seus documentos não saem do aparelho. O idioma (português, inglês ou espanhol) se troca dentro do programa.
 
-**Versão 0.6, ainda em teste.**
+**Versão 0.7, ainda em teste.**
 
 ## O que faz
 
@@ -22,7 +22,7 @@ Leitor e editor de PDF para Windows e Android. Sem conta, sem anúncio, e funcio
 | **Assinar** | desenhando, digitando o nome ou com uma foto da assinatura |
 | **Anotar** | desenho, texto, carimbo, visto, X e nota |
 | **Formulários** | escrever nos campos e marcar as caixas |
-| **Páginas** | mudar a ordem, girar, apagar, juntar e tirar páginas; numerar, marca-d'água, cabeçalho e rodapé; dividir em vários arquivos |
+| **Páginas** | mudar a ordem, girar, apagar, juntar e tirar páginas; numerar, marca-d'água, cabeçalho e rodapé; dividir em vários arquivos; salvar uma cópia com senha |
 | **Digitalizar** | a foto de uma folha vira PDF, com ajuste dos cantos |
 | **Exportar e reduzir** | texto para Word; página como imagem; cópia mais leve para enviar |
 | **Imprimir** | no computador e no celular |
@@ -55,6 +55,7 @@ Quando sai uma versão nova, o próprio programa avisa. Ele só consulta a inter
 ## Bom saber
 
 - A leitura em voz alta usa a voz instalada no aparelho, sem mandar o texto para a internet. Em PDF que é só imagem não há texto para ler.
+- Colocar senha salva uma cópia nova, com AES de 256 bits. Se esquecer a senha, não há como recuperar.
 - Ao dividir um PDF, o computador salva os arquivos numa pasta e o celular salva um `.zip`.
 - O arquivo original nunca é alterado sem você confirmar: o programa salva uma cópia.
 - Exportar para Word leva só o texto, sem imagens nem o desenho da página.
