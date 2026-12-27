@@ -11,18 +11,18 @@
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
 
-**Version 0.5, still being tested.**
+**Version 0.6, still being tested.**
 
 ## What it does
 
 | Feature | What you can do |
 |---|---|
-| **Read** | find, copy text, highlight, presentation mode, night mode; reopens on the page where you stopped |
+| **Read** | find, copy text, highlight, read aloud, presentation mode, night mode; reopens on the page where you stopped |
 | **Home and favorites** | go back to the start screen without closing the app and mark favorite files |
 | **Sign** | by drawing, typing your name or using a photo of your signature |
 | **Annotate** | drawing, text, stamp, check mark, X and note |
 | **Forms** | fill in fields and tick boxes |
-| **Pages** | reorder, rotate, delete, merge and extract; page numbers, watermark, header and footer |
+| **Pages** | reorder, rotate, delete, merge and extract; page numbers, watermark, header and footer; split into several files |
 | **Scan** | a photo of a sheet becomes a PDF, with corner adjustment |
 | **Export and shrink** | text to Word; a page as an image; a lighter copy to send |
 | **Print** | on computer and phone |
@@ -54,6 +54,8 @@ When a new version is out, the app tells you. It only goes online for that.
 
 ## Good to know
 
+- Read aloud uses the voice installed on your device and does not send the text to the internet. A PDF that is only images has no text to read.
+- When you split a PDF, the computer saves the files to a folder and the phone saves a `.zip`.
 - The original file is never changed without your confirmation: the app saves a copy.
 - Export to Word carries the text only, without images or page layout.
 - Reduce size turns pages into images, so text can no longer be selected. It always saves a new file.

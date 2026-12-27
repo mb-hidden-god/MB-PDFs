@@ -11,18 +11,18 @@
 
 Leitor e editor de PDF para Windows e Android. Sem conta, sem anúncio, e funciona sem internet. Os seus documentos não saem do aparelho. O idioma (português, inglês ou espanhol) se troca dentro do programa.
 
-**Versão 0.5, ainda em teste.**
+**Versão 0.6, ainda em teste.**
 
 ## O que faz
 
 | Função | O que dá para fazer |
 |---|---|
-| **Ler** | buscar, copiar texto, marca-texto, apresentação, modo noturno; reabre na página em que você parou |
+| **Ler** | buscar, copiar texto, marca-texto, ouvir em voz alta, apresentação, modo noturno; reabre na página em que você parou |
 | **Início e favoritos** | voltar à tela inicial sem fechar o programa e marcar os arquivos favoritos |
 | **Assinar** | desenhando, digitando o nome ou com uma foto da assinatura |
 | **Anotar** | desenho, texto, carimbo, visto, X e nota |
 | **Formulários** | escrever nos campos e marcar as caixas |
-| **Páginas** | mudar a ordem, girar, apagar, juntar e tirar páginas; numerar, marca-d'água, cabeçalho e rodapé |
+| **Páginas** | mudar a ordem, girar, apagar, juntar e tirar páginas; numerar, marca-d'água, cabeçalho e rodapé; dividir em vários arquivos |
 | **Digitalizar** | a foto de uma folha vira PDF, com ajuste dos cantos |
 | **Exportar e reduzir** | texto para Word; página como imagem; cópia mais leve para enviar |
 | **Imprimir** | no computador e no celular |
@@ -54,6 +54,8 @@ Quando sai uma versão nova, o próprio programa avisa. Ele só consulta a inter
 
 ## Bom saber
 
+- A leitura em voz alta usa a voz instalada no aparelho, sem mandar o texto para a internet. Em PDF que é só imagem não há texto para ler.
+- Ao dividir um PDF, o computador salva os arquivos numa pasta e o celular salva um `.zip`.
 - O arquivo original nunca é alterado sem você confirmar: o programa salva uma cópia.
 - Exportar para Word leva só o texto, sem imagens nem o desenho da página.
 - Reduzir tamanho transforma as páginas em imagem, então o texto deixa de poder ser selecionado. Sai sempre como arquivo novo.
