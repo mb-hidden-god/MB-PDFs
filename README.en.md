@@ -27,6 +27,7 @@ PDF reader and editor for Windows and Android. No account, no ads, works offline
 | **Export and shrink** | text to Word; a page as an image; a lighter copy to send |
 | **Print** | on computer and phone |
 | **Markdown and HTML** | open `.md` and `.html` files and save them as PDF |
+| **Word and PowerPoint** | open `.docx` and `.pptx` files, read only |
 | **Share** | on the phone, send the file to another app |
 
 ## On the computer
@@ -62,6 +63,7 @@ When a new version is out, the app tells you. It only goes online for that.
 - Reduce size turns pages into images, so text can no longer be selected. It always saves a new file.
 - What you type in a form is drawn on top of the field. It prints and sends correctly, but a system that reads the fields internally will see them empty.
 - Password-protected PDFs open with the password, but their pages cannot be reorganized.
+- Word and PowerPoint are read only and may look slightly different from the original. The old `.doc` and `.ppt` formats do not open.
 
 ---
 

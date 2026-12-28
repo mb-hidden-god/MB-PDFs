@@ -27,6 +27,7 @@ Leitor e editor de PDF para Windows e Android. Sem conta, sem anúncio, e funcio
 | **Exportar e reduzir** | texto para Word; página como imagem; cópia mais leve para enviar |
 | **Imprimir** | no computador e no celular |
 | **Markdown e HTML** | abrir arquivos `.md` e `.html` e salvar como PDF |
+| **Word e PowerPoint** | abrir arquivos `.docx` e `.pptx`, só para ler |
 | **Compartilhar** | no celular, mandar o arquivo para outro aplicativo |
 
 ## No computador
@@ -62,6 +63,7 @@ Quando sai uma versão nova, o próprio programa avisa. Ele só consulta a inter
 - Reduzir tamanho transforma as páginas em imagem, então o texto deixa de poder ser selecionado. Sai sempre como arquivo novo.
 - O que você escreve num formulário fica desenhado por cima do campo. Imprime e envia certo, mas um sistema que lê os campos por dentro vai vê-los vazios.
 - PDF protegido por senha abre com a senha, mas as páginas não podem ser reorganizadas.
+- Word e PowerPoint são só para leitura, e a aparência pode mudar um pouco em relação ao original. Os formatos antigos `.doc` e `.ppt` não abrem.
 
 ---
 
