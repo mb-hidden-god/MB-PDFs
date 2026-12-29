@@ -28,6 +28,7 @@ Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funcio
 | **Imprimir** | en la computadora y en el teléfono |
 | **Markdown y HTML** | abrir archivos `.md` y `.html` y guardarlos como PDF |
 | **Word y PowerPoint** | abrir archivos `.docx` y `.pptx`, solo para leer |
+| **Tachar** | borrar de verdad nombres, números y fragmentos en una copia del PDF antes de enviarla |
 | **Compartir** | en el celular, enviar el archivo a otra aplicación |
 
 ## En la computadora
@@ -64,6 +65,7 @@ Cuando sale una versión nueva, la propia aplicación avisa. Solo usa internet p
 - Lo que escribes en un formulario queda dibujado encima del campo. Se imprime y se envía bien, pero un sistema que lea los campos por dentro los verá vacíos.
 - Un PDF con contraseña se abre con ella, pero sus páginas no se pueden reorganizar.
 - Word y PowerPoint son solo de lectura y pueden verse un poco distintos del original. Los formatos antiguos `.doc` y `.ppt` no se abren.
+- En la copia tachada, la página tachada se convierte en imagen. La búsqueda no encuentra palabras dentro de fotos u hojas escaneadas: arrastra sobre ellas y revisa la copia antes de enviarla.
 
 ---
 

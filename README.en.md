@@ -28,6 +28,7 @@ PDF reader and editor for Windows and Android. No account, no ads, works offline
 | **Print** | on computer and phone |
 | **Markdown and HTML** | open `.md` and `.html` files and save them as PDF |
 | **Word and PowerPoint** | open `.docx` and `.pptx` files, read only |
+| **Redact** | permanently remove names, numbers and passages in a copy of the PDF before sending it |
 | **Share** | on the phone, send the file to another app |
 
 ## On the computer
@@ -64,6 +65,7 @@ When a new version is out, the app tells you. It only goes online for that.
 - What you type in a form is drawn on top of the field. It prints and sends correctly, but a system that reads the fields internally will see them empty.
 - Password-protected PDFs open with the password, but their pages cannot be reorganized.
 - Word and PowerPoint are read only and may look slightly different from the original. The old `.doc` and `.ppt` formats do not open.
+- In the redacted copy, a redacted page becomes an image. The redaction search does not find words inside photos or scanned sheets: drag over them and check the copy before sending it.
 
 ---
 
