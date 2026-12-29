@@ -1,17 +1,19 @@
-# MB PDFs
+# MB Documentos
 
-![MB PDFs /mb](logo.png)
+![MB Documentos /mb](logo.png)
 
 <p align="center"><a href="README.md">Português</a> · <a href="README.en.md">English</a> · <b>Español</b></p>
 
 <p align="center">
-  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar_para_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
-  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Descargar APK para Android" src="https://img.shields.io/badge/Descargar_APK_para_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Descargar para Windows" src="docs/botoes/windows-es.svg" width="320" height="84"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Descargar para Android (APK)" src="docs/botoes/android-es.svg" width="320" height="84"></a>
 </p>
+
+Abre, edita, une, divide, comprime y protege PDFs y documentos, con OCR y firma.
 
 Lector y editor de PDF para Windows y Android. Sin cuenta, sin anuncios y funciona sin internet. Tus documentos no salen del aparato. El idioma (portugués, inglés o español) se cambia dentro de la aplicación.
 
-**Versión 0.7, todavía en pruebas.**
+**Versión 0.9, todavía en pruebas.**
 
 ## Qué hace
 

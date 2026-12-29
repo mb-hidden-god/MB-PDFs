@@ -1,17 +1,19 @@
-# MB PDFs
+# MB Documentos
 
-![MB PDFs /mb](logo.png)
+![MB Documentos /mb](logo.png)
 
 <p align="center"><a href="README.md">Português</a> · <b>English</b> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
-  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FFB21E?style=for-the-badge&labelColor=18151D"></a>
-  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Download APK for Android" src="https://img.shields.io/badge/Download_APK_for_Android-342E45?style=for-the-badge&labelColor=18151D"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs-Setup.exe"><img alt="Download for Windows" src="docs/botoes/windows-en.svg" width="320" height="84"></a>
+  <a href="https://github.com/mb-hidden-god/MB-PDFs/releases/latest/download/MB-PDFs.apk"><img alt="Download for Android (APK)" src="docs/botoes/android-en.svg" width="320" height="84"></a>
 </p>
+
+Open, edit, merge, split, compress and protect PDFs and documents, with OCR and signing.
 
 PDF reader and editor for Windows and Android. No account, no ads, works offline. Your documents never leave your device. Switch the language (Portuguese, English or Spanish) inside the app.
 
-**Version 0.7, still being tested.**
+**Version 0.9, still being tested.**
 
 ## What it does
 
